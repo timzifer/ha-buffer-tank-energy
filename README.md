@@ -167,4 +167,4 @@ The **State of Charge** sensor exposes additional attributes intended for custom
 
 ## License
 
-MIT
+[MIT](LICENSE)
